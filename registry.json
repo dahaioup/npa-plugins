@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T05:51:43Z",
+  "updated_at": "2026-11-30T12:08:17Z",
   "plugins": [
     {
       "id": "npa-remote",
@@ -124,6 +124,9 @@
           "size": 9171968,
           "format": "binary"
         }
+      ],
+      "requires": [
+        "obscura-engine"
       ]
     },
     {
@@ -186,6 +189,80 @@
           "sha256": "1e12bd4de09e6b364bc986171956eefb40f0e021f4c378ba52f869eb71a9c0fc",
           "size": 4982272,
           "format": "binary"
+        }
+      ]
+    },
+    {
+      "id": "obscura-engine",
+      "name": "obscura 引擎",
+      "version": "0.2.7",
+      "description": "obscura 无头浏览器引擎（与 npa-obscura 插件兼容的兜底版本；正常情况插件优先用外部上游的最新版）",
+      "kind": "dependency",
+      "homepage": "https://github.com/h4ckf0r0day/obscura",
+      "install": {
+        "dir": "bin",
+        "executable": "obscura"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/obscura-engine-v0.2.7/obscura-x86_64-macos.tar.gz",
+          "sha256": "c47383e5b5551e09d2055ee7bdcce788af409fb4394e39bdaf179734df18e829",
+          "size": 69818596,
+          "format": "tar.gz",
+          "files": [
+            "obscura",
+            "obscura-worker"
+          ]
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/obscura-engine-v0.2.7/obscura-aarch64-macos.tar.gz",
+          "sha256": "fc7e73f23058f18d6d5be983d83b24ba374d12167677657a307a9476c0f5a7c1",
+          "size": 67612634,
+          "format": "tar.gz",
+          "files": [
+            "obscura",
+            "obscura-worker"
+          ]
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/obscura-engine-v0.2.7/obscura-x86_64-linux.tar.gz",
+          "sha256": "11b53d27cd743e00e196e216920e7f3f794cf378e3f1792b8d25d3beabaf9cad",
+          "size": 72018118,
+          "format": "tar.gz",
+          "files": [
+            "obscura",
+            "obscura-worker"
+          ]
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/obscura-engine-v0.2.7/obscura-aarch64-linux.tar.gz",
+          "sha256": "4ee0aeeb38fa8bb2cb004ba104abe1c79f1bdfd02f51672c694e8234a5ae0e5c",
+          "size": 69952302,
+          "format": "tar.gz",
+          "files": [
+            "obscura",
+            "obscura-worker"
+          ]
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/obscura-engine-v0.2.7/obscura-x86_64-windows.zip",
+          "sha256": "be983b663552e11faf8c1e07696578bad622dbeb48afb9f59036032ca8e97fb3",
+          "size": 72427564,
+          "format": "zip",
+          "files": [
+            "obscura",
+            "obscura-worker"
+          ]
         }
       ]
     }
