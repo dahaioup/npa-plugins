@@ -79,49 +79,49 @@
         {
           "os": "darwin",
           "arch": "amd64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-darwin-amd64",
-          "sha256": "de44c88dd45858d1d05d5ba27de481e87769cdce26d3123d9b4cc54ed2f1b29e",
-          "size": 10037344,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-darwin-amd64",
+          "sha256": "805139d81274ca4a633a155b1dc23a2c4a573cf3431406375810ef1fd3e07b07",
+          "size": 10124832,
           "format": "binary"
         },
         {
           "os": "darwin",
           "arch": "arm64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-darwin-arm64",
-          "sha256": "411bf022bdf0b6af7c7a044b698ce071cfd29e73915889a6eccf299a88e4403c",
-          "size": 9335202,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-darwin-arm64",
+          "sha256": "f9c8392e54eb3089d620479de3e4311601853e801d06df64badeee22846603d8",
+          "size": 9402706,
           "format": "binary"
         },
         {
           "os": "linux",
           "arch": "amd64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-linux-amd64",
-          "sha256": "7f961cecc62c7a63e40441c014e767993c1a2fe61bf1fb0cbf591fefed1f7a5b",
-          "size": 9810080,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-linux-amd64",
+          "sha256": "d211ce6a81d2a49a7815c5448542f6e76899201851571660f9bf3dc232b6d492",
+          "size": 9896096,
           "format": "binary"
         },
         {
           "os": "linux",
           "arch": "arm64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-linux-arm64",
-          "sha256": "7606f198141544be0bcc4b9a98b79b880de42c04933c575a845df7b2e1cdf5f1",
-          "size": 9109664,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-linux-arm64",
+          "sha256": "fb2e33e959e7c91a93381a4671f259a33d548d875ef1cadfdbd36338c7c9a6f2",
+          "size": 9240736,
           "format": "binary"
         },
         {
           "os": "windows",
           "arch": "amd64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-windows-amd64.exe",
-          "sha256": "3871bb5fd47ce689756e1a3eecd891b97e313bc73c042d4ff2b41bd359505609",
-          "size": 10067456,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-windows-amd64.exe",
+          "sha256": "42ea51814d2211f731b4e23b88e50ed83c98272a48291ae19a30be77f458d6a1",
+          "size": 10158592,
           "format": "binary"
         },
         {
           "os": "windows",
           "arch": "arm64",
-          "url": "https://github.com/dahaioup/npa-plugins/releases/download/v0.4.1-1795829395/npa-obscura-windows-arm64.exe",
-          "sha256": "05dff5361af103ad1b3431b34498c25244904e5be574e0fae62807a123aa53f4",
-          "size": 9171968,
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/plugins-v0.5.0/npa-obscura-windows-arm64.exe",
+          "sha256": "a6ceeabc4ed69783d6fb799ce11a96a250c37b378f745ce03ff82501514c0afc",
+          "size": 9253888,
           "format": "binary"
         }
       ],
