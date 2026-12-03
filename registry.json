@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T02:40:11Z",
+  "updated_at": "2026-12-03T12:20:00Z",
   "plugins": [
     {
       "id": "npa-remote",
@@ -342,40 +342,40 @@
           "os": "darwin",
           "arch": "amd64",
           "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_darwin_amd64.tar.gz",
-          "sha256": "b79411b4bee20a728e19bd977e7b0fd1de5b346fa0d1529e25b02398d4dcad9f",
-          "size": 37785778,
+          "sha256": "fe988c0d3e7d7f969a7a661ddb53f6659de5945a87ccf4dbcb64e7df44b323ee",
+          "size": 37785784,
           "format": "tar.gz"
         },
         {
           "os": "darwin",
           "arch": "arm64",
           "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_darwin_arm64.tar.gz",
-          "sha256": "849c9d712550362d55b3b48e5cffc9fd0a577632dfe856a44832c2c44cf32617",
-          "size": 36742599,
+          "sha256": "8fe4bde74002215c2348feeb7ee75524ea83e48614d8befb09b4a15cf2abe62e",
+          "size": 36742601,
           "format": "tar.gz"
         },
         {
           "os": "linux",
           "arch": "amd64",
           "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_linux_amd64.tar.gz",
-          "sha256": "4384924e64612b063262f065874baebf88f551dd9206526039130881b9288eff",
-          "size": 37531642,
+          "sha256": "1cc0d05061772d33b2c6883c0ce2aab608e349a5b4e48848d241c852cf1551ed",
+          "size": 37533621,
           "format": "tar.gz"
         },
         {
           "os": "linux",
           "arch": "arm64",
           "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_linux_arm64.tar.gz",
-          "sha256": "ed7ea379a2c095bcdf9892004cf3cc96a00016c5fca1827f62873693be5a7807",
-          "size": 36356426,
+          "sha256": "d7167b90aff12399581c9de9ef536a51e0e09e487dd2fa013d055225ee409bb9",
+          "size": 36359042,
           "format": "tar.gz"
         },
         {
           "os": "windows",
           "arch": "amd64",
           "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_windows_amd64.tar.gz",
-          "sha256": "f7d9eaf123515f4317068294049dc0bd521890c72adcf78b31031db0e48d7eca",
-          "size": 35137369,
+          "sha256": "04863de07d317900342620ba2d9553cb6e3759b877b424183164bb07ae871bb5",
+          "size": 35140618,
           "format": "tar.gz"
         }
       ]
