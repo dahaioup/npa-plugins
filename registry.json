@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:08:17Z",
+  "updated_at": "2026-12-03T02:40:11Z",
   "plugins": [
     {
       "id": "npa-remote",
@@ -263,6 +263,120 @@
             "obscura",
             "obscura-worker"
           ]
+        }
+      ]
+    },
+    {
+      "id": "npa-image",
+      "name": "NPA Image Processing",
+      "version": "0.1.0",
+      "description": "NPA 图像处理插件：格式转换、色彩处理、裁剪、标注（直线/曲线/填充区域 + 文字）、模板匹配（ZNCC 金字塔粗筛）、色块检测。纯 Rust、零 CGO、零外部依赖，Linux 产物完全静态。插件自报槽位 image（端口 56754）。",
+      "kind": "plugin",
+      "capabilities": [
+        "image"
+      ],
+      "homepage": "https://github.com/dahaioup/npa-image-plugin",
+      "install": {
+        "dir": "plugins/image",
+        "executable": "npa-image"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/image-v0.1.0/npa-plugin-image_darwin_amd64.tar.gz",
+          "sha256": "abeda69a10fb54ad110a8a006bbfb0919b2ed262fbd14d0d5109a64c08abeb4a",
+          "size": 1894091,
+          "format": "tar.gz"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/image-v0.1.0/npa-plugin-image_darwin_arm64.tar.gz",
+          "sha256": "b3eddcb1f6dfa3f9f2587cb2bc51e5df952b6cdc9ea74aef2795799147fff9d3",
+          "size": 1771786,
+          "format": "tar.gz"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/image-v0.1.0/npa-plugin-image_linux_amd64.tar.gz",
+          "sha256": "5359df1c8f9b1d31e7803f85d3cc9e2631086e07c062b8f71f925f5e5ff3f538",
+          "size": 2032029,
+          "format": "tar.gz"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/image-v0.1.0/npa-plugin-image_linux_arm64.tar.gz",
+          "sha256": "8a71e02f8f2966609cbf098286a146d54bb20aa28290321eb8a781518289cf8f",
+          "size": 1867445,
+          "format": "tar.gz"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/image-v0.1.0/npa-plugin-image_windows_amd64.tar.gz",
+          "sha256": "8dc6e22009d57d1c89096ffbe1b3b36726243b30746b3e6f08d41519b7a46e4b",
+          "size": 1927696,
+          "format": "tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "npa-ocr",
+      "name": "NPA OCR",
+      "version": "0.1.0",
+      "description": "NPA OCR 插件：PP-OCRv6 small 中英文识别 + 文本框坐标，随包捆绑 ONNX Runtime 1.23.2 与模型，不依赖节点预装任何东西。插件自报槽位 ocr（端口 56755）。",
+      "kind": "plugin",
+      "capabilities": [
+        "ocr"
+      ],
+      "homepage": "https://github.com/dahaioup/npa-ocr-plugin",
+      "install": {
+        "dir": "plugins/ocr",
+        "executable": "npa-ocr"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_darwin_amd64.tar.gz",
+          "sha256": "b79411b4bee20a728e19bd977e7b0fd1de5b346fa0d1529e25b02398d4dcad9f",
+          "size": 37785778,
+          "format": "tar.gz"
+        },
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_darwin_arm64.tar.gz",
+          "sha256": "849c9d712550362d55b3b48e5cffc9fd0a577632dfe856a44832c2c44cf32617",
+          "size": 36742599,
+          "format": "tar.gz"
+        },
+        {
+          "os": "linux",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_linux_amd64.tar.gz",
+          "sha256": "4384924e64612b063262f065874baebf88f551dd9206526039130881b9288eff",
+          "size": 37531642,
+          "format": "tar.gz"
+        },
+        {
+          "os": "linux",
+          "arch": "arm64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_linux_arm64.tar.gz",
+          "sha256": "ed7ea379a2c095bcdf9892004cf3cc96a00016c5fca1827f62873693be5a7807",
+          "size": 36356426,
+          "format": "tar.gz"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "url": "https://github.com/dahaioup/npa-plugins/releases/download/ocr-v0.1.0/npa-plugin-ocr_windows_amd64.tar.gz",
+          "sha256": "f7d9eaf123515f4317068294049dc0bd521890c72adcf78b31031db0e48d7eca",
+          "size": 35137369,
+          "format": "tar.gz"
         }
       ]
     }
